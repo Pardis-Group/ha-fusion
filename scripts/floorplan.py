@@ -777,6 +777,8 @@ PINS = [
     ("light.office_homeoffice", "Office", None, (575, 830)),
     ("light.wc_wc", "Kitchen", None, (480, 250)),
     ("light.wc_wc_2", "WC", None, (690, 240)),
+    ("light.bedroom_schlafzimmer_schlaflampe", "Bedroom", None, (126, 34, 50)),        # lamp on the nightstand by the window
+    ("light.living_room_wohnzimmer_nebentisch", "Living Room", None, (40, 952, 50)),   # lamp on the small side table left of the TV
 ]
 
 # world rectangles of each room, for the lighting overlay on the page

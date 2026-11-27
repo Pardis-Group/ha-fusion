@@ -67,3 +67,13 @@ pins:
   room: WC
   x: 72.5
   y: 40.4
+- id: 8
+  entity_id: light.bedroom_schlafzimmer_schlaflampe
+  room: Bedroom
+  x: 36.5
+  y: 8.7
+- id: 9
+  entity_id: light.living_room_wohnzimmer_nebentisch
+  room: Living Room
+  x: 5.6
+  y: 69.8
